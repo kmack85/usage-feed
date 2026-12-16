@@ -1,7 +1,7 @@
 {
   "grok": {
-    "pct_used": 30,
-    "updated_at": "2026-12-15T22:54:06-05:00"
+    "pct_used": 31,
+    "updated_at": "2026-12-16T06:50:37-05:00"
   },
   "claude": {
     "pct_used": 29,
